@@ -88,13 +88,13 @@ function App() {
 
     {/* ABOUT TEXT */}
     <p className="text-base leading-relaxed opacity-80 mb-10">
-      I am an Information Technology diploma student who focuses on web development,
-      data analysis, and interface design. I enjoy creating clean and structured digital
-      experiences by turning ideas into functional and visually consistent layouts.
-      I also like exploring data to find meaningful patterns that support better
-      decision-making. Through every project, I aim to combine creativity, clarity,
-      and technical understanding to produce work that is both useful and aesthetically pleasing.
-    </p>
+  I am an Information Technology diploma student focused on web development and
+  software quality assurance. I enjoy creating clean, responsive, and structured
+  web applications by turning ideas into functional and visually consistent layouts.
+  I also take pride in testing and automating workflows to ensure reliability and
+  smooth performance. Through every project, I aim to combine creativity, clarity,
+  and technical understanding to produce work that is both practical and aesthetically pleasing.
+</p>
 
     {/* Statistics */}
     <div className="flex items-center justify-between">
