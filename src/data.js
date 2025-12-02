@@ -118,10 +118,10 @@ export const listProyek = [
   {
     id: 7,
     gambar: Proyek7,
-    nama: "Design and Testing Mobile-Based Attendance SAT Del Institute of Technology",
+    nama: "Mobile-Based Attendance AT Del Institute of Technology",
     desk: "A mobile-based attendance system designed and developed to support automated student presence tracking at Institut Teknologi Del...",
-    tools: ["Figma","Testing"],
-    link: "https://www.figma.com/design/w1Txv2RNAFILu6RcXPMMHG/Untitled?node-id=0-1&t=hj1k4Iw8JLUJ7kpi-1"
+    tools: ["Figma","Testing","Go", "Flutter", "Dart"],
+    link: "https://github.com/marshandaks/Del-Presence.git"
   },
   {
       id: 8,
